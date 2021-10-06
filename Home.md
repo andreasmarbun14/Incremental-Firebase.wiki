@@ -157,11 +157,11 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 
 ## *5. Administrative Data*
 ### *5.1 Firebase*
-*Item|Value|Note*
+*Alat|Nilai|Note*
 :-----:|:-----:|:-----:
-Google Firebase Account|yusufhusain243@gmail.com|Akun Gmail
-Username|Incremental123 (Not Real)|Username Firebase
-Password|Incremental123 (Not Real)|PasswordFirebase
+Google Firebase Account|andreasmarbun0@gmail.com|Akun Gmail
+Username|Incremental-Sekiro (Not Real)|Username Firebase
+Password|Increnate_SekiroCoin (Not Real)|PasswordFirebase
 
 
 ## *6. Reusable Codes*
