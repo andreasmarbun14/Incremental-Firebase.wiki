@@ -165,11 +165,9 @@ Password|Increnate_SekiroCoin (Not Real)|PasswordFirebase
 
 
 ## *6. Reusable Codes*
-* AchievementController.cs : Digunakan untuk mengatur achievement, menampilkan pop up notifikasi achievement, dan mengatur tipe-tipe achievement.
 * ResourceController.cs : Digunakan untuk mengatur resource config, resource parent, resource prefab, tap text prefab, gold idon, gold info, dan auto collect info.
-* TapText.cs : Digunakan untuk menampilkan teks ketika player meng-klik coin.
-* GameManager.cs : Digunakan untuk mengatur resource button, image, deskripsi, upgrade cost, dan unlock cost.
-* AnalysisManager.cs : Digunakan untuk menganalisis game dan para player yang sedang online.
+* TapText.cs : Digunakan untuk menampilkan teks ketika player meng-klik coin dan menambahkan sound ketika diklik.
+* GameManager.cs : Digunakan untuk mengatur resource button, image, deskripsi, upgrade cost, dan unlock cost serta menambahkan sound ketika diklik.
 
 ## *7. Other Notes*
 Modul ini digunakan untuk mengimplementasikan game Incremental Tugas Studi independent Agate chater 9
