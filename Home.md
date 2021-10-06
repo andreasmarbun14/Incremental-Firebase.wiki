@@ -8,10 +8,10 @@ Date/Time|Version|Authority|Perubahan/Penambahan Khusus
 :-----:|:-----:|:-----:|:-----:
 30 - 9 - 2021|V-0.1|Andreas Marbun|Membuat Incremental Game
 30 - 9 - 2021|V-0.1|Andreas Marbun|Menambahkan Model Fonts
-30 - 9 - 2021|V-0.1|Andreas Marbun|Menambahkan Fitur Animasi Text
-1 - 10 - 2021|V-0.2|Andreas Marbun|Mengimplementasikan Fitur Save/Load Local Dan Firebase Cloud
+30 - 9 - 2021|V-0.2|Andreas Marbun|Menambahkan Fitur Animasi Text
+1 - 10 - 2021|V-0.3|Andreas Marbun|Mengimplementasikan Fitur Save/Load Local Dan Firebase Cloud
 1 - 10 - 2021|V-0.4|Andreas Marbun|Menambahkan Background UI
-2 - 10 - 2021|V-0.4|Andreas Marbun|Initial Assets To Github
+2 - 10 - 2021|V-0.5|Andreas Marbun|Initial Assets To Github
 
 ## Table Of Content
 Template Version history <br>
