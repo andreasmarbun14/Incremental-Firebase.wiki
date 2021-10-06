@@ -150,7 +150,7 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 
 ## *4. Technical Document*
 ### *4.1 Class Diagram*
-![](https://github.com/andreasmarbun14/Diagram-Draw-io/blob/8101f0449c6c95f0a3c16d2b589bd6349e266182/Diagram%20Class.drawio.png)
+![](https://github.com/andreasmarbun14/Diagram-Draw-io/blob/b2f064cd4bc69ee2998df6f958dc03170250336d/Diagram%20Class.drawio.png)
 
 ### *4.2 Activity Diagram*
 ![]()
