@@ -153,7 +153,7 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 ![](https://github.com/andreasmarbun14/Diagram-Draw-io/blob/b2f064cd4bc69ee2998df6f958dc03170250336d/Diagram%20Class.drawio.png)
 
 ### *4.2 Activity Diagram*
-![]()
+![](https://github.com/andreasmarbun14/Diagram-Draw-io/blob/948f8cf243cf3a02aa4434688531cd287c661663/Activity%20Diagram.drawio.png)
 
 ## *5. Administrative Data*
 ### *5.1 Firebase*
