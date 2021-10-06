@@ -38,13 +38,16 @@ Table Of Content <br>
 7. Other Notes <br>
 
 ## *1. Introduction*
-Incremental Game merupakan sebuah game sederhana dimana player harus melakukan spam klik sebanyak mungkin agar mendapatkan poin tinggi. Player juga bisa upgrade level dengan menggunakan poin yang telah dikumpulkan sebelumnya. Setelah diupgrade jumlah koin yang dikumpulkan akan bertambah sesuai dengan progression level. Game ini juga mengimplementasikan ilmu fisika didalamnya dimana koin akan berubah wujud menjadi mengecil dan kemudian balik seperti semula dengan transform. serta mengimplementasikan konsep inheritance dalam Object Oriented Programming (OOP). Pada game ini juga memiliki penyimpanan progression secara local ataupun menggunakan cloud
+Incremental Game merupakan sebuah game sederhana dimana player harus melakukan spam klik sebanyak mungkin agar mendapatkan poin tinggi. Player juga bisa upgrade level dengan menggunakan poin yang telah dikumpulkan sebelumnya. Setelah diupgrade jumlah koin yang dikumpulkan akan bertambah sesuai dengan progression level. Game ini juga mengimplementasikan ilmu fisika didalamnya dimana koin akan berubah wujud menjadi mengecil dan kemudian balik seperti semula dengan transform. serta mengimplementasikan konsep inheritance dalam Object Oriented Programming (OOP). Pada game ini juga memiliki penyimpanan progression secara local ataupun menggunakan cloud.
 
 ## *1.1 Purpose & Objective*
-Incremental Game ditargetkan untuk pemain casual agar dapat dimainkan di sela sela aktifitas para pemain. Target utama dalam game ini adalah untuk mengumpulkan skor sebanyak mungkin. Player akan mengklik koin yang bergerak kesana kemari untuk mengumpulkan skor.
+Incremental Game ditargetkan untuk player yang ingin mengisi waktu luang disaat bosan. Target utama dalam game ini adalah untuk mengumpulkan skor sebanyak mungkin. Player akan mengklik koin yang bergerak kesana kemari untuk mengumpulkan skor.
+
 ## *1.2 Project Scope*
 Pada game ini akan diimplementasikan fitur fitur berikut:
 * Animation Fonts
+* Sound Upgrade Tap (Impact)
+* Sound Achievement (Impact)
 * Tap Coin
 * Move Coin
 * Upgrade Level
