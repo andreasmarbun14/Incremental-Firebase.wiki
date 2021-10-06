@@ -60,14 +60,15 @@ Pada game ini akan diimplementasikan fitur fitur berikut:
 *Platform/OS* : Android 4.1 "Jelly Bean" (API level 16) (Rendah) atau android 7 dan ke-atasnya(Rekomendasi) <br>
 *RAM* : 512 MB
 ## 2.2 Tools Used
-*Menggunakan|Alat|Use*
+Menggunakan|Alat|Use
 :-----:|:-----:|:-----:
 Prog|Java SDK|JDK & JRE 8
 Prog|NDK|android-ndk-r16b
 Prog|Unity|Ver 2018.3.3f1
 
 ## *2.3 Engines & Middleware*
-Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan. Dan database yang digunakan adalah menggunakan firebase.
+Game ini akan dibuat dengan menggunakan Unity2D dan UI dalam game engine. Physics dalam game pun akan menggunakan fitur Physics2D Dan UI dari Unity untuk mempermudah pengerjaan. Dan database yang digunakan adalah menggunakan firebase strorage.
+
 ## *2.4 File Format*
 File Type|Extension|Description
 :-----:|:-----:|:-----:
@@ -75,16 +76,17 @@ Assets|.png|Image Used In Game
 Code Script|.cs|Game Script
 Assets|.jpg|Background Images
 Assets Animation|.anim .controller|Animation dan Animator controller
+
 ## *2.5 Technical Code*
 ### *2.5.1 Technical Specification*
-*Type|Description*
+Type|Description
 :-----:|:-----:
 Platform|Android Mobile
 Programming Languange|C#
 
 ## *3. Technical Feature*
-## *3.1 Bounchiness pada objek koin dalam game*
-Pada game objek koin, akan terpengaruh gaya pantul atau bounchiness, sehingga ketika terkena dinding pembatas akan memantul kembali. Koin juga dibeirkan addforce atau gaya gerak agar bergerak.
+## *3.1 Coin Transform*
+Pada game objek koin, ketika diklik koin akan mengecil kemudian akan kembali seperti semula
 
 ### *3.1.1 Implementation 1 - Physics 2D Unity*
 Game object koin akan diberikan komponen rigidbody2d. komponen ini akan mensimulasikan physics 2d pada unity. Tidak lupa untuk menambahkan komponen circile collider 2d. komponen ini akan mensimulasikan penghalang atau simpelnya koin bisa bertabrakan dengan objek lainnya yang mempunyai collider juga. Dalam kasus ini akan terdapat dinding collider di 4 sisi yang mengelilingi koin. Dalam objek koin juga ditambahkan physics material 2d agar bisa diatur gaya pantulan ketika tabrakan.
@@ -94,6 +96,12 @@ Membuat script yang akan mensimulasikan gaya pantulan dengan mengimplenetasikan 
 
 ### *3.1.3 Selected Implementation*
 Physics 2d dari unity akan digunakan untuk mensimulasikan physics pada game objeck maksudnya agar objek seolah olah real karena jika hanya diberikan collider atau pembatas maka ojek tersebut masih seolah olah virtual. Menggunakan physics material 2d untuk pantulan juga lebih baik dibandingkan dengan membuat script baru. Karena bisa saja terjadi bug/error yang tidak diinginkan.
+
+### *3.1.4 Sound Scripts
+ketika player melakukan tap koin akan ada suara harimau mengaung, jika menekan tombol upgrade maka akan mengeluarkan sound sing-sing xinn. Lalu jika kita melakukan unlock maka akan mendapatkan achievement dan disusul dengan sound orderan shopeefood.
+
+### *3.1.5 Sound Background
+Kalian akan mendengar musik bad style time back (Lagu Pendongeng Handal FB)
 
 ## *3.2 Unlock Resource*
 Ketika koin yang dimiliki player sudah cukup atau lebih besar daripada harga resource yang belum dibuka, maka player dapat membuka (unlock) resource tersebut.
