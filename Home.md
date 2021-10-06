@@ -1,7 +1,4 @@
 ## Technical Design Document
-
-*
-
 # [Incremental Game]
 ## Content version history
 Date/Time|Version|Authority|Perubahan/Penambahan Khusus
@@ -138,10 +135,10 @@ Selected Implementation 1 yaitu firebase karena belum ada solusi lain
 
 ## *4. Technical Document*
 ### *4.1 Class Diagram*
-![](https://github.com/YusufHusain243/Diagram/blob/dacc8af487f8852b32766833fbacda88a950ce49/Untitled%20Diagram-Page-1.drawio.png)
+![]()
 
 ### *4.2 Activity Diagram*
-![](https://github.com/YusufHusain243/Diagram/blob/dacc8af487f8852b32766833fbacda88a950ce49/Untitled%20Diagram-Page-2.drawio.png)
+![]()
 
 ## *5. Administrative Data*
 ### *5.1 Firebase*
