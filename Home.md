@@ -57,18 +57,21 @@ Pada game ini akan diimplementasikan fitur fitur berikut:
 *Platform/OS* : Android 4.1 "Jelly Bean" (API level 16) (Rendah) atau android 7 dan ke-atasnya(Rekomendasi) <br>
 *RAM* : 512 MB
 ## 2.2 Tools Used
-*Users|Tool|Use*
+*Menggunakan|Alat|Use*
 :-----:|:-----:|:-----:
 Prog|Java SDK|JDK & JRE 8
 Prog|NDK|android-ndk-r16b
 Prog|Unity|Ver 2018.3.3f1
+
 ## *2.3 Engines & Middleware*
 Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan. Dan database yang digunakan adalah menggunakan firebase.
 ## *2.4 File Format*
-*File Type|Extension|Description*
+File Type|Extension|Description
 :-----:|:-----:|:-----:
 Assets|.png|Image Used In Game
 Code Script|.cs|Game Script
+Assets|.jpg|Background Images
+Assets Animation|.anim .controller|Animation dan Animator controller
 ## *2.5 Technical Code*
 ### *2.5.1 Technical Specification*
 *Type|Description*
