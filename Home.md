@@ -38,28 +38,29 @@ Table Of Content <br>
 7. Other Notes <br>
 
 ## *1. Introduction*
-Incremental Game adalah sebuah game sederhana dimana player diharuskan menklik koin sebanyak mungkin untuk mendapatkan skor tertinggi. Player juga bisa upgrade level dengan menggunakan skor yang sudah dikumpulkan. Setelah diupgrade jumlah koin yang dikumpulkan akan bertambah sesuai dengan progression level. Game ini juga mensimulasikan ilmu fisika didalamnya dimana koin akan bergerak dan memantul dengan menerapkan bounchiness. serta mengimplementasikan konsep inheritance dalam Object Oriented Programming (OOP). Pada game ini juga memiliki penyimpanan progression secara local ataupun didalam cloud.
+Incremental Game merupakan sebuah game sederhana dimana player harus melakukan spam klik sebanyak mungkin agar mendapatkan poin tinggi. Player juga bisa upgrade level dengan menggunakan poin yang telah dikumpulkan sebelumnya. Setelah diupgrade jumlah koin yang dikumpulkan akan bertambah sesuai dengan progression level. Game ini juga mengimplementasikan ilmu fisika didalamnya dimana koin akan berubah wujud menjadi mengecil dan kemudian balik seperti semula dengan transform. serta mengimplementasikan konsep inheritance dalam Object Oriented Programming (OOP). Pada game ini juga memiliki penyimpanan progression secara local ataupun menggunakan cloud
 
 ## *1.1 Purpose & Objective*
 Incremental Game ditargetkan untuk pemain casual agar dapat dimainkan di sela sela aktifitas para pemain. Target utama dalam game ini adalah untuk mengumpulkan skor sebanyak mungkin. Player akan mengklik koin yang bergerak kesana kemari untuk mengumpulkan skor.
 ## *1.2 Project Scope*
 Pada game ini akan diimplementasikan fitur fitur berikut:
-* Bounchiness untuk objek game.
+* Animation Fonts
 * Tap Coin
 * Move Coin
 * Upgrade Level
 * Unlock Resources
-* Save&Load Progression from local
-* Save&Load Progression from cloud (firebase)
+* Save/Load Progression from local
+* Save/Load Progression from cloud (firebase)
 
 ## *2. Technical Overview*
 ## *2.1 Target Systems Requirements*
-*Platform/OS* : Android 4.1 "Jelly Bean" (API level 16) <br>
+*Platform/OS* : Android 4.1 "Jelly Bean" (API level 16) (Rendah) atau android 7 dan ke-atasnya(Rekomendasi) <br>
 *RAM* : 512 MB
-## *2.2 Tools Used*
+## 2.2 Tools Used
 *Users|Tool|Use*
 :-----:|:-----:|:-----:
 Prog|Java SDK|JDK & JRE 8
+Prog|NDK|android-ndk-r16b
 Prog|Unity|Ver 2018.3.3f1
 ## *2.3 Engines & Middleware*
 Game ini akan dibuat dengan menggunakan Unity2D game engine. Physics dalam game pun akan menggunakan fitur Physics2D dari Unity untuk mempermudah pengerjaan. Dan database yang digunakan adalah menggunakan firebase.
